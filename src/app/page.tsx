@@ -60,6 +60,8 @@ const Page = () => {
 						</dl>
 
 						<div className="reveal mt-14 flex flex-wrap items-center justify-center gap-x-6 gap-y-10 border-t border-white/10 pt-12">
+							<div className="flex h-12 w-40 items-center justify-center"><Image src="/content/client-kitchensync-white.png" alt="KitchenSync" width={262} height={55} className="max-h-7 w-auto opacity-45 transition hover:opacity-80" /></div>
+							<div className="flex h-12 w-40 items-center justify-center"><Image src="/content/client-plugin-paradise-white.png" alt="Plugin Paradise" width={946} height={153} className="max-h-7 w-auto opacity-45 transition hover:opacity-80" /></div>
 							<div className="flex h-12 w-40 items-center justify-center"><Image src="/content/client-jb-hifi-white.png" alt="JB Hi-Fi" width={275} height={153} className="max-h-8 w-auto opacity-45 transition hover:opacity-80" /></div>
 							<div className="flex h-12 w-40 items-center justify-center"><Image src="/content/client-schick-white.png" alt="Schick Civil Construction" width={1283} height={255} className="max-h-6 w-auto opacity-45 transition hover:opacity-80" /></div>
 							<div className="flex h-12 w-40 items-center justify-center"><Image src="/content/client-star-safety-white.png" alt="Star Safety" width={720} height={450} className="max-h-11 w-auto opacity-45 transition hover:opacity-80" /></div>
@@ -112,6 +114,19 @@ const Page = () => {
 						<p className="reveal font-mono text-xs uppercase tracking-[0.25em] text-stone-500">02 — Selected work</p>
 						<h2 className="reveal mt-6 max-w-2xl font-display text-5xl leading-tight text-stone-100 sm:text-6xl">Every one designed, built and delivered by me.</h2>
 
+						{/* Featured: KitchenSync */}
+						<article className="reveal mt-20 grid items-center gap-10 lg:grid-cols-5">
+							<a href="https://kitchensync.co.nz" className="group block lg:col-span-3">
+								<Image src="/content/case-kitchensync.jpeg" alt="KitchenSync operating system for food businesses" width={1024} height={509} className="w-full rounded-xl ring-1 ring-white/15 transition group-hover:ring-white/40" />
+							</a>
+							<div className="lg:col-span-2">
+								<p className="font-mono text-xs uppercase tracking-[0.25em] text-stone-500">KitchenSync · Web</p>
+								<h3 className="mt-3 font-display text-4xl text-stone-100">KitchenSync</h3>
+								<p className="mt-4 text-base leading-relaxed text-stone-400">KitchenSync is a complete operating system for food businesses. As Technical Co-founder, I helped design and build the platform so kitchens can run purchasing, stock management, costing, recipes, menus and selling in one system.</p>
+								<a href="https://kitchensync.co.nz" className="mt-5 inline-block font-mono text-sm text-stone-300 underline decoration-stone-700 underline-offset-8 transition hover:text-white hover:decoration-stone-400">kitchensync.co.nz ↗</a>
+							</div>
+						</article>
+
 						{/* Featured: StarSafe */}
 						<article className="reveal mt-20 grid items-center gap-10 lg:grid-cols-5">
 							<a href="https://starsafe.app" className="group block lg:col-span-3">
@@ -125,29 +140,36 @@ const Page = () => {
 							</div>
 						</article>
 
-						{/* Featured: Ōkupu */}
+						{/* Featured: Plugin Paradise */}
 						<article className="reveal mt-20 grid items-center gap-10 lg:grid-cols-5">
 							<div className="order-2 lg:order-1 lg:col-span-2">
-								<p className="font-mono text-xs uppercase tracking-[0.25em] text-stone-500">Ōkupu · Marketplace · Web, iOS, Android</p>
-								<h3 className="mt-3 font-display text-4xl text-stone-100">The first Māori online translation service</h3>
-								<p className="mt-4 text-base leading-relaxed text-stone-400">Customers place an order and fluent te reo Māori translators deliver it. I built the payments, automatic payouts and audio recording, and set it up so other languages can use the same system. 1,000+ translations completed.</p>
-								<a href="https://okupu.co.nz" className="mt-5 inline-block font-mono text-sm text-stone-300 underline decoration-stone-700 underline-offset-8 transition hover:text-white hover:decoration-stone-400">okupu.co.nz ↗</a>
-								<figure className="mt-7 border-l border-stone-700 pl-5">
+								<p className="font-mono text-xs uppercase tracking-[0.25em] text-stone-500">Plugin Paradise · Web</p>
+								<h3 className="mt-3 font-display text-4xl text-stone-100">Plugin Paradise</h3>
+								<p className="mt-4 text-base leading-relaxed text-stone-400">Plugin Paradise is a side project I built and run myself. It sells small, focused plugins for systems businesses already use, such as Xero, Shopify and ServiceM8.</p>
+								<a href="https://www.pluginparadise.com/" className="mt-5 inline-block font-mono text-sm text-stone-300 underline decoration-stone-700 underline-offset-8 transition hover:text-white hover:decoration-stone-400">pluginparadise.com ↗</a>
+							</div>
+							<a href="https://www.pluginparadise.com/" className="group order-1 block lg:order-2 lg:col-span-3">
+								<Image src="/content/case-plugin-paradise.jpeg" alt="Plugin Paradise custom plugins catalogue" width={1024} height={507} className="w-full rounded-xl ring-1 ring-white/15 transition group-hover:ring-white/40" />
+							</a>
+						</article>
+
+						{/* Grid: remaining five */}
+						<div className="mt-24 grid gap-x-10 gap-y-16 sm:grid-cols-2">
+							<article className="reveal">
+								<Image src="/content/case-okupu.jpeg" alt="Ōkupu translation marketplace" width={2878} height={1528} className="w-full rounded-xl ring-1 ring-white/15" />
+								<p className="mt-6 font-mono text-xs uppercase tracking-[0.25em] text-stone-500">Ōkupu · Marketplace · Web, iOS, Android</p>
+								<h3 className="mt-2 font-display text-3xl text-stone-100">The first Māori online translation service</h3>
+								<p className="mt-3 text-base leading-relaxed text-stone-400">Customers place an order and fluent te reo Māori translators deliver it. I built the payments, automatic payouts and audio recording, and set it up so other languages can use the same system. 1,000+ translations completed.</p>
+								<figure className="mt-5 border-l border-stone-700 pl-5">
 									<blockquote className="text-sm leading-relaxed text-stone-400">&ldquo;E kaha ana taku whaikupu kia mahi ki tō Rikus taha me tō hinonga te whai ake nei.&rdquo;</blockquote>
 									<p className="mt-2 text-sm italic leading-relaxed text-stone-500">&ldquo;I wholeheartedly recommend working alongside Rikus on your next venture.&rdquo;</p>
-									<figcaption className="mt-3 flex items-center gap-2.5 text-sm">
+									<figcaption className="mt-2 flex items-center gap-2.5 text-sm">
 										<Image src="/content/testimonial-aroha.jpeg" alt="Aroha Turner" width={400} height={400} className="h-8 w-8 rounded-full grayscale ring-1 ring-white/20" />
 										<span><span className="font-semibold text-stone-200">Aroha Turner</span> <span className="text-stone-500">· Founder, Ōkupu</span></span>
 									</figcaption>
 								</figure>
-							</div>
-							<a href="https://okupu.co.nz" className="group order-1 block lg:order-2 lg:col-span-3">
-								<Image src="/content/case-okupu.jpeg" alt="Ōkupu translation marketplace" width={2878} height={1528} className="w-full rounded-xl ring-1 ring-white/15 transition group-hover:ring-white/40" />
-							</a>
-						</article>
+							</article>
 
-						{/* Grid: remaining four */}
-						<div className="mt-24 grid gap-x-10 gap-y-16 sm:grid-cols-2">
 							<article className="reveal">
 								<Image src="/content/case-takaro.jpeg" alt="Tākaro te reo Māori vocabulary game" width={2870} height={1398} className="w-full rounded-xl ring-1 ring-white/15" />
 								<p className="mt-6 font-mono text-xs uppercase tracking-[0.25em] text-stone-500">Game Kings · Language games</p>
